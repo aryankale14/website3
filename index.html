@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Qahwa House | بيت القهوة</title>
+    <meta name="description" content="Al Qahwa House – A traditional Emirati café celebrating Arabic coffee culture, heritage, and hospitality. Experience authentic gahwa, dates, and cultural events.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ========== NAVBAR ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">☪</span>
+                <span class="logo-text" data-en="Al Qahwa House" data-ar="بيت القهوة">Al Qahwa House</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#story" data-en="Our Story" data-ar="قصتنا">Our Story</a></li>
+                <li><a href="#drinks" data-en="Drinks & Dates" data-ar="مشروبات وتمور">Drinks & Dates</a></li>
+                <li><a href="#gallery" data-en="Gallery" data-ar="معرض الصور">Gallery</a></li>
+                <li><a href="#events" data-en="Events" data-ar="الفعاليات">Events</a></li>
+                <li><a href="#location" data-en="Visit Us" data-ar="زورونا">Visit Us</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+                    <span class="lang-label" data-en="عربي" data-ar="English">عربي</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section class="hero" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-geometric"></div>
+        <div class="hero-content">
+            <div class="hero-badge" data-en="Since 1987" data-ar="منذ ١٩٨٧">Since 1987</div>
+            <h1 class="hero-title">
+                <span class="hero-title-en" data-en="Where Tradition Meets Every Sip" data-ar="حيث يلتقي التراث في كل رشفة">Where Tradition Meets Every Sip</span>
+            </h1>
+            <p class="hero-arabic-title">حيث يلتقي التراث في كل رشفة</p>
+            <p class="hero-subtitle" data-en="Experience the timeless art of Arabic coffee — brewed with cardamom, saffron, and generations of Emirati hospitality." data-ar="عِش فن القهوة العربية الخالد — محضّرة بالهيل والزعفران وأجيال من الضيافة الإماراتية.">Experience the timeless art of Arabic coffee — brewed with cardamom, saffron, and generations of Emirati hospitality.</p>
+            <div class="hero-cta">
+                <a href="#drinks" class="btn btn-primary" data-en="Explore Our Menu" data-ar="استعرض قائمتنا">Explore Our Menu</a>
+                <a href="#story" class="btn btn-secondary" data-en="Our Heritage" data-ar="تراثنا">Our Heritage</a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span data-en="Scroll to discover" data-ar="مرر للاكتشاف">Scroll to discover</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- ========== OUR STORY ========== -->
+    <section class="section story-section" id="story">
+        <div class="geometric-divider"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-en="Heritage" data-ar="التراث">Heritage</span>
+                <h2 class="section-title" data-en="Our Story" data-ar="قصتنا">Our Story</h2>
+                <div class="title-ornament"></div>
+            </div>
+            <div class="story-grid">
+                <div class="story-image reveal reveal-left">
+                    <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=600&h=750&fit=crop" alt="Traditional Arabic coffee preparation">
+                    <div class="image-frame"></div>
+                </div>
+                <div class="story-content reveal reveal-right">
+                    <h3 data-en="Rooted in Emirati Heritage" data-ar="متجذّرون في التراث الإماراتي">Rooted in Emirati Heritage</h3>
+                    <p data-en="Al Qahwa House was born from a deep love for Emirati traditions. In the heart of the UAE, our founders — inspired by their grandparents' majlis gatherings — set out to create a space where the ancient ritual of Arabic coffee isn't just preserved, but celebrated." data-ar="وُلد بيت القهوة من حب عميق للتقاليد الإماراتية. في قلب الإمارات، انطلق مؤسسونا — مستلهمين من مجالس أجدادهم — لإنشاء مكان لا تُحفظ فيه طقوس القهوة العربية العريقة فحسب، بل يُحتفى بها.">Al Qahwa House was born from a deep love for Emirati traditions. In the heart of the UAE, our founders — inspired by their grandparents' majlis gatherings — set out to create a space where the ancient ritual of Arabic coffee isn't just preserved, but celebrated.</p>
+                    <p data-en="Every cup we serve carries centuries of hospitality. From the careful selection of green coffee beans to the hand-ground cardamom, each step honors the meticulous craft passed down through generations of Emirati families." data-ar="كل فنجان نقدمه يحمل قروناً من الضيافة. من اختيار حبوب البن الأخضر بعناية إلى الهيل المطحون يدوياً، كل خطوة تكرّم الحرفية الدقيقة المتوارثة عبر أجيال العائلات الإماراتية.">Every cup we serve carries centuries of hospitality. From the careful selection of green coffee beans to the hand-ground cardamom, each step honors the meticulous craft passed down through generations of Emirati families.</p>
+                    <div class="story-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-en="35+" data-ar="+٣٥">35+</span>
+                            <span class="stat-label" data-en="Years of Heritage" data-ar="عاماً من التراث">Years of Heritage</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-en="12" data-ar="١٢">12</span>
+                            <span class="stat-label" data-en="Signature Blends" data-ar="خلطة مميزة">Signature Blends</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-en="∞" data-ar="∞">∞</span>
+                            <span class="stat-label" data-en="Cups of Warmth" data-ar="فناجين دافئة">Cups of Warmth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== DRINKS & DATES ========== -->
+    <section class="section drinks-section" id="drinks">
+        <div class="geometric-bg"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-en="Menu" data-ar="القائمة">Menu</span>
+                <h2 class="section-title" data-en="Traditional Drinks & Dates" data-ar="مشروبات وتمور تقليدية">Traditional Drinks & Dates</h2>
+                <div class="title-ornament"></div>
+                <p class="section-subtitle" data-en="Savour authentic flavours crafted with love and tradition" data-ar="تذوّق نكهات أصيلة صُنعت بحب وتقاليد">Savour authentic flavours crafted with love and tradition</p>
+            </div>
+            <div class="drinks-grid">
+                <!-- Drink Card 1 -->
+                <div class="drink-card reveal">
+                    <div class="drink-icon">☕</div>
+                    <h3 data-en="Arabic Gahwa" data-ar="القهوة العربية">Arabic Gahwa</h3>
+                    <p data-en="Light-roasted coffee infused with cardamom and saffron, served in traditional finjans. The soul of Arabian hospitality." data-ar="قهوة محمصة خفيفة بالهيل والزعفران، تُقدم في الفناجين التقليدية. روح الضيافة العربية.">Light-roasted coffee infused with cardamom and saffron, served in traditional finjans. The soul of Arabian hospitality.</p>
+                    <span class="drink-price" data-en="AED 18" data-ar="١٨ د.إ">AED 18</span>
+                </div>
+                <!-- Drink Card 2 -->
+                <div class="drink-card reveal">
+                    <div class="drink-icon">🫖</div>
+                    <h3 data-en="Karak Chai" data-ar="شاي كرك">Karak Chai</h3>
+                    <p data-en="Rich, creamy spiced tea brewed slowly with evaporated milk, cinnamon, and a hint of rose. A UAE street-side favourite." data-ar="شاي متبّل غني وكريمي يُطهى ببطء مع الحليب المبخر والقرفة ولمسة ورد. المفضل في شوارع الإمارات.">Rich, creamy spiced tea brewed slowly with evaporated milk, cinnamon, and a hint of rose. A UAE street-side favourite.</p>
+                    <span class="drink-price" data-en="AED 15" data-ar="١٥ د.إ">AED 15</span>
+                </div>
+                <!-- Drink Card 3 -->
+                <div class="drink-card reveal">
+                    <div class="drink-icon">🥛</div>
+                    <h3 data-en="Saffron Laban" data-ar="لبن بالزعفران">Saffron Laban</h3>
+                    <p data-en="Chilled buttermilk kissed with saffron and rose water. A cooling, fragrant refresher rooted in Gulf heritage." data-ar="لبن مبرّد بالزعفران وماء الورد. مشروب منعش ذو عطر غني متجذر في تراث الخليج.">Chilled buttermilk kissed with saffron and rose water. A cooling, fragrant refresher rooted in Gulf heritage.</p>
+                    <span class="drink-price" data-en="AED 14" data-ar="١٤ د.إ">AED 14</span>
+                </div>
+                <!-- Drink Card 4 -->
+                <div class="drink-card reveal">
+                    <div class="drink-icon">🌴</div>
+                    <h3 data-en="Assorted Dates Platter" data-ar="طبق تمور متنوع">Assorted Dates Platter</h3>
+                    <p data-en="A curated selection of premium Emirati dates — Kholas, Lulu, and Dabbas — paired with Arabic coffee and camel milk chocolate." data-ar="تشكيلة منتقاة من التمور الإماراتية الفاخرة — خلاص ولولو ودبّس — مع القهوة العربية وشوكولاتة حليب الإبل.">A curated selection of premium Emirati dates — Kholas, Lulu, and Dabbas — paired with Arabic coffee and camel milk chocolate.</p>
+                    <span class="drink-price" data-en="AED 25" data-ar="٢٥ د.إ">AED 25</span>
+                </div>
+                <!-- Drink Card 5 -->
+                <div class="drink-card reveal">
+                    <div class="drink-icon">🍯</div>
+                    <h3 data-en="Luqaimat" data-ar="اللقيمات">Luqaimat</h3>
+                    <p data-en="Golden, crispy dumplings drizzled with date syrup and sesame. A beloved Emirati dessert, served warm." data-ar="عجين ذهبي مقرمش مع دبس التمر والسمسم. حلوى إماراتية محبوبة، تُقدم ساخنة.">Golden, crispy dumplings drizzled with date syrup and sesame. A beloved Emirati dessert, served warm.</p>
+                    <span class="drink-price" data-en="AED 20" data-ar="٢٠ د.إ">AED 20</span>
+                </div>
+                <!-- Drink Card 6 -->
+                <div class="drink-card reveal">
+                    <div class="drink-icon">🌹</div>
+                    <h3 data-en="Rose & Pistachio Milk" data-ar="حليب الورد والفستق">Rose & Pistachio Milk</h3>
+                    <p data-en="Warm milk infused with Damascene rose, crushed pistachios, and a touch of honey. A floral, velvety delight." data-ar="حليب دافئ بالورد الدمشقي والفستق المطحون ولمسة عسل. متعة مخملية بنكهة الزهور.">Warm milk infused with Damascene rose, crushed pistachios, and a touch of honey. A floral, velvety delight.</p>
+                    <span class="drink-price" data-en="AED 22" data-ar="٢٢ د.إ">AED 22</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== GALLERY ========== -->
+    <section class="section gallery-section" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-en="Ambiance" data-ar="الأجواء">Ambiance</span>
+                <h2 class="section-title" data-en="Gallery" data-ar="معرض الصور">Gallery</h2>
+                <div class="title-ornament"></div>
+                <p class="section-subtitle" data-en="Step inside our majlis — where warmth, beauty, and tradition reside" data-ar="ادخل مجلسنا — حيث يقيم الدفء والجمال والتقاليد">Step inside our majlis — where warmth, beauty, and tradition reside</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-large reveal">
+                    <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&h=600&fit=crop&q=80" alt="Majlis style café seating area" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="The Grand Majlis" data-ar="المجلس الكبير">The Grand Majlis</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=500&h=500&fit=crop&q=80" alt="Arabic coffee and dates" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Gahwa & Dates" data-ar="القهوة والتمر">Gahwa & Dates</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=500&h=500&fit=crop&q=80" alt="Arabic geometric décor" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Heritage Décor" data-ar="ديكور التراث">Heritage Décor</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1585830700856-7e323e938820?w=500&h=500&fit=crop&q=80" alt="Traditional brass dallah" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="The Dallah" data-ar="الدلّة">The Dallah</span>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-wide reveal">
+                    <img src="https://images.unsplash.com/photo-1590577976322-3d2d6e2130d5?w=800&h=400&fit=crop&q=80" alt="Café interior with warm lighting" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Warm Evenings" data-ar="أمسيات دافئة">Warm Evenings</span>
+                    </div>
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1514066558159-fc8c737ef259?w=500&h=500&fit=crop&q=80" alt="Traditional spices and ingredients" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span data-en="Our Ingredients" data-ar="مكوّناتنا">Our Ingredients</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CULTURAL EVENTS ========== -->
+    <section class="section events-section" id="events">
+        <div class="geometric-bg"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-en="Culture" data-ar="الثقافة">Culture</span>
+                <h2 class="section-title" data-en="Cultural Events" data-ar="فعاليات ثقافية">Cultural Events</h2>
+                <div class="title-ornament"></div>
+                <p class="section-subtitle" data-en="Immerse yourself in the living traditions of Arabian culture" data-ar="انغمس في التقاليد الحيّة للثقافة العربية">Immerse yourself in the living traditions of Arabian culture</p>
+            </div>
+            <div class="events-grid">
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <span class="event-day">14</span>
+                        <span class="event-month" data-en="MAR" data-ar="مارس">MAR</span>
+                    </div>
+                    <div class="event-content">
+                        <h3 data-en="Arabic Poetry Evening" data-ar="أمسية شعرية عربية">Arabic Poetry Evening</h3>
+                        <p data-en="An enchanting evening of classical Nabati poetry readings accompanied by oud melodies. Open mic for aspiring poets." data-ar="أمسية ساحرة من قراءات الشعر النبطي الكلاسيكي برفقة ألحان العود. ميكروفون مفتوح للشعراء الطامحين.">An enchanting evening of classical Nabati poetry readings accompanied by oud melodies. Open mic for aspiring poets.</p>
+                        <span class="event-time" data-en="7:00 PM – 10:00 PM" data-ar="٧:٠٠ م – ١٠:٠٠ م">7:00 PM – 10:00 PM</span>
+                    </div>
+                </div>
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <span class="event-day">21</span>
+                        <span class="event-month" data-en="MAR" data-ar="مارس">MAR</span>
+                    </div>
+                    <div class="event-content">
+                        <h3 data-en="Oud & Coffee Night" data-ar="ليلة العود والقهوة">Oud & Coffee Night</h3>
+                        <p data-en="Live oud performance paired with a guided tasting of rare Arabic coffee blends from Yemen, Ethiopia, and Saudi Arabia." data-ar="عزف عود حي مع تذوق موجّه لخلطات القهوة العربية النادرة من اليمن وإثيوبيا والسعودية.">Live oud performance paired with a guided tasting of rare Arabic coffee blends from Yemen, Ethiopia, and Saudi Arabia.</p>
+                        <span class="event-time" data-en="6:30 PM – 9:30 PM" data-ar="٦:٣٠ م – ٩:٣٠ م">6:30 PM – 9:30 PM</span>
+                    </div>
+                </div>
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <span class="event-day">28</span>
+                        <span class="event-month" data-en="MAR" data-ar="مارس">MAR</span>
+                    </div>
+                    <div class="event-content">
+                        <h3 data-en="Arabic Calligraphy Workshop" data-ar="ورشة الخط العربي">Arabic Calligraphy Workshop</h3>
+                        <p data-en="Learn the art of Thuluth and Naskh calligraphy from a master calligrapher. All materials provided. Beginners welcome." data-ar="تعلّم فن خط الثلث والنسخ من خطاط بارع. جميع المواد متوفرة. المبتدئون مرحّب بهم.">Learn the art of Thuluth and Naskh calligraphy from a master calligrapher. All materials provided. Beginners welcome.</p>
+                        <span class="event-time" data-en="4:00 PM – 7:00 PM" data-ar="٤:٠٠ م – ٧:٠٠ م">4:00 PM – 7:00 PM</span>
+                    </div>
+                </div>
+                <div class="event-card reveal">
+                    <div class="event-date">
+                        <span class="event-day">05</span>
+                        <span class="event-month" data-en="APR" data-ar="أبريل">APR</span>
+                    </div>
+                    <div class="event-content">
+                        <h3 data-en="Heritage Storytelling" data-ar="حكايات التراث">Heritage Storytelling</h3>
+                        <p data-en="Gather around as elders share folktales and wisdom from old Arabia. For families — children are especially welcome." data-ar="اجتمعوا حيث يشارك الكبار الحكايات الشعبية وحكمة العرب القدماء. للعائلات — الأطفال مرحّب بهم بشكل خاص.">Gather around as elders share folktales and wisdom from old Arabia. For families — children are especially welcome.</p>
+                        <span class="event-time" data-en="5:00 PM – 8:00 PM" data-ar="٥:٠٠ م – ٨:٠٠ م">5:00 PM – 8:00 PM</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== LOCATION & TIMINGS ========== -->
+    <section class="section location-section" id="location">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag" data-en="Find Us" data-ar="موقعنا">Find Us</span>
+                <h2 class="section-title" data-en="Location & Timings" data-ar="الموقع والمواعيد">Location & Timings</h2>
+                <div class="title-ornament"></div>
+            </div>
+            <div class="location-grid">
+                <div class="location-map reveal reveal-left">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3631.407!2d55.2708!3d25.2048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDEyJzE3LjMiTiA1NcKwMTYnMTUuMCJF!5e0!3m2!1sen!2sae!4v1700000000000"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Al Qahwa House Location"></iframe>
+                </div>
+                <div class="location-info reveal reveal-right">
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h3 data-en="Address" data-ar="العنوان">Address</h3>
+                        <p data-en="Al Fahidi Historical District<br>Bur Dubai, Dubai, UAE" data-ar="حي الفهيدي التاريخي<br>بر دبي، دبي، الإمارات">Al Fahidi Historical District<br>Bur Dubai, Dubai, UAE</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">🕐</div>
+                        <h3 data-en="Opening Hours" data-ar="ساعات العمل">Opening Hours</h3>
+                        <div class="hours-table">
+                            <div class="hours-row">
+                                <span data-en="Saturday – Wednesday" data-ar="السبت – الأربعاء">Saturday – Wednesday</span>
+                                <span data-en="7:00 AM – 11:00 PM" data-ar="٧:٠٠ ص – ١١:٠٠ م">7:00 AM – 11:00 PM</span>
+                            </div>
+                            <div class="hours-row">
+                                <span data-en="Thursday – Friday" data-ar="الخميس – الجمعة">Thursday – Friday</span>
+                                <span data-en="7:00 AM – 12:00 AM" data-ar="٧:٠٠ ص – ١٢:٠٠ ص">7:00 AM – 12:00 AM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <h3 data-en="Contact" data-ar="التواصل">Contact</h3>
+                        <p>+971 4 353 5678</p>
+                        <p>info@alqahwahouse.ae</p>
+                    </div>
+                    <a href="#" class="btn btn-primary btn-full" data-en="Reserve a Majlis" data-ar="احجز مجلسك">Reserve a Majlis</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-geometric"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <span class="logo-icon">☪</span>
+                    <span class="logo-text" data-en="Al Qahwa House" data-ar="بيت القهوة">Al Qahwa House</span>
+                    <p data-en="Preserving the art of Arabian coffee, one cup at a time." data-ar="نحفظ فن القهوة العربية، فنجاناً بعد فنجان.">Preserving the art of Arabian coffee, one cup at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h4>
+                    <a href="#story" data-en="Our Story" data-ar="قصتنا">Our Story</a>
+                    <a href="#drinks" data-en="Menu" data-ar="القائمة">Menu</a>
+                    <a href="#gallery" data-en="Gallery" data-ar="معرض الصور">Gallery</a>
+                    <a href="#events" data-en="Events" data-ar="الفعاليات">Events</a>
+                </div>
+                <div class="footer-social">
+                    <h4 data-en="Follow Us" data-ar="تابعنا">Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" aria-label="Instagram" class="social-link">𝕏</a>
+                        <a href="#" aria-label="Facebook" class="social-link">𝑓</a>
+                        <a href="#" aria-label="TikTok" class="social-link">♪</a>
+                        <a href="#" aria-label="WhatsApp" class="social-link">✆</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="© 2026 Al Qahwa House. All rights reserved. Crafted with ❤ and cardamom." data-ar="© ٢٠٢٦ بيت القهوة. جميع الحقوق محفوظة. صُنع بـ ❤ والهيل.">© 2026 Al Qahwa House. All rights reserved. Crafted with ❤ and cardamom.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
